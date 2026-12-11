@@ -1,6 +1,6 @@
 <div align="center">
   <img align="right" src="./profile-art.webp" width="160" alt="Illustration" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=F7768E&center=true&vCenter=true&width=480&lines=Hi+%F0%9F%91%8B%2C+I'm+Judy.&repeat=false" alt="Hi, I'm Judy" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=FFFFFF&center=true&vCenter=true&width=480&lines=Hi+%F0%9F%91%8B%2C+I'm+Judy.&repeat=false" alt="Hi, I'm Judy" />
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F7768E&center=true&vCenter=true&width=480&lines=Building+small+things;Exploring+code+and+AI" alt="Building small things and exploring code and AI" />
 </div>
