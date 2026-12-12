@@ -9,7 +9,7 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/554454545/554454545/main/profile-banner.png" width="100%" alt="Illustration below the typing animation" />
+  <a href="https://shaoer.cntv.cn/360tg/dedttdyb/index.shtml"><img src="https://raw.githubusercontent.com/554454545/554454545/main/profile-banner.png" width="100%" alt="Illustration below the typing animation" /></a>
 </p>
 
 <h2 align="center">翻斗花园今日放映：童年不限时。<br/>Now showing in Fandou Garden: childhood on repeat.</h2>
