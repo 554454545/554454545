@@ -5,16 +5,3 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=480&lines=Building+small+things;Exploring+code+and+AI" alt="Building small things and exploring code and AI" />
 </div>
 <br clear="right"/>
-
----
-
-<table width="100%">
-<tr><td><code>● ● ●</code> &nbsp; <code>judy@github</code></td></tr>
-<tr><td>
-<pre><code>❯ whoami
-BunnyJudy · Nanjing, China
-
-❯ ls ~/links
-<a href="https://github.com/554454545?tab=repositories">repositories/</a>  <a href="https://space.bilibili.com/401014314">bilibili/</a></code></pre>
-</td></tr>
-</table>
