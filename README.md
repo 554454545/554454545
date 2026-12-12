@@ -8,24 +8,13 @@
 
 ---
 
-## About
+<table width="100%">
+<tr><td><code>● ● ●</code> &nbsp; <code>judy@github</code></td></tr>
+<tr><td>
+<pre><code>❯ whoami
+BunnyJudy · Nanjing, China
 
-I use this space to share the things I am learning, building, and exploring.
-
-## Currently
-
-- 🌱 Learning by making and documenting the process
-- 🛠️ Building small experiments and useful projects
-- ✨ Exploring code, AI, and creative tools
-
-## Building
-
-Projects and notes will live here as they take shape.
-
-## Connect
-
-- GitHub: [@554454545](https://github.com/554454545)
-
----
-
-_Still exploring, still building._
+❯ ls ~/links
+<a href="https://github.com/554454545?tab=repositories">repositories/</a>  <a href="https://space.bilibili.com/401014314">bilibili/</a></code></pre>
+</td></tr>
+</table>
