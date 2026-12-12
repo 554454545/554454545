@@ -11,3 +11,5 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/554454545/554454545/main/profile-banner.png" width="100%" alt="Illustration below the typing animation" />
 </p>
+
+<p align="center"><sub>左边捧着花，右边眨着眼。</sub></p>
