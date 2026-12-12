@@ -12,4 +12,4 @@
   <a href="https://www.bilibili.com/video/BV1QzVR63E3L/"><img src="https://raw.githubusercontent.com/554454545/554454545/main/profile-banner.png" width="100%" alt="Illustration below the typing animation" /></a>
 </p>
 
-<h2 align="center">翻斗花园今日放映：童年不限时。<br/>Now showing in Fandou Garden: childhood on repeat.</h2>
+<h3 align="center">翻斗花园今日放映：童年不限时。<br/>Now showing in Fandou Garden: childhood on repeat.</h3>
