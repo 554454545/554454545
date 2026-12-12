@@ -12,4 +12,4 @@
   <img src="https://raw.githubusercontent.com/554454545/554454545/main/profile-banner.png" width="100%" alt="Illustration below the typing animation" />
 </p>
 
-<p align="center"><sub>左边捧着花，右边眨着眼。</sub></p>
+<p align="center"><sub>图图献花，小美回了个眨眼。<br/>Tutu brings flowers. Xiaomei answers with a wink.</sub></p>
