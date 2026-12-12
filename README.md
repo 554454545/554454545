@@ -7,5 +7,5 @@
 <br clear="right"/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/554454545/554454545/main/profile-art.webp" width="160" alt="Illustration below the typing animation" />
+  <img src="https://raw.githubusercontent.com/554454545/554454545/main/profile-art.webp" width="100%" alt="Illustration below the typing animation" />
 </p>
