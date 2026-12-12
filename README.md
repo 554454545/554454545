@@ -9,5 +9,5 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/554454545/554454545/main/profile-banner.svg" width="100%" alt="Illustration below the typing animation" />
+  <img src="https://raw.githubusercontent.com/554454545/554454545/main/profile-banner.png" width="100%" alt="Illustration below the typing animation" />
 </p>
