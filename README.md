@@ -5,3 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=480&lines=Building+small+things;Exploring+code+and+AI" alt="Building small things and exploring code and AI" />
 </div>
 <br clear="right"/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/554454545/554454545/main/profile-art.webp" width="160" alt="Illustration below the typing animation" />
+</p>
