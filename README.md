@@ -15,4 +15,4 @@
 </p>
 
 <h2 align="center">翻斗花园今日放映：童年不限时。<br/>Now showing in Fandou Garden: childhood on repeat.</h2>
-<p align="center"><a href="https://www.bilibili.com/video/BV1QzVR63E3L/">▶　点击放映　Bilibili ↗</a></p>
+<p align="center"><a href="https://www.bilibili.com/video/BV1QzVR63E3L/"><img src="./bilibili-play.svg" width="122" height="34" alt="在 Bilibili 播放" /></a></p>
