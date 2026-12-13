@@ -1,5 +1,5 @@
 <div align="center">
-    <img align="right" src="https://media1.tenor.com/m/l2YDCpF8cGAAAAAC/dudu-bubu-dudu-bubu-popcorn.gif" width="160" alt="Bubu and Dudu watching with popcorn" />
+    <img align="right" src="https://media.tenor.com/l2YDCpF8cGAAAAAj/dudu-bubu-dudu-bubu-popcorn.gif" width="160" alt="Bubu and Dudu watching with popcorn" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=FFFFFF&center=true&vCenter=true&width=480&lines=Hi+%F0%9F%91%8B%2C+I'm+Judy.&repeat=false" alt="Hi, I'm Judy" />
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=480&lines=Building+small+things;Exploring+code+and+AI" alt="Building small things and exploring code and AI" />
