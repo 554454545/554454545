@@ -3,6 +3,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=FFFFFF&center=true&vCenter=true&width=480&lines=Hi+%F0%9F%91%8B%2C+I'm+Judy.&repeat=false" alt="Hi, I'm Judy" />
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=480&lines=Building+small+things;Exploring+code+and+AI" alt="Building small things and exploring code and AI" />
+  <br/>
+  <img src="./mint-wave.svg" width="273" alt="Mint waveform" />
 </div>
 <br clear="right"/>
 
