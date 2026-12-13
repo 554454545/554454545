@@ -5,7 +5,7 @@
   <g text-anchor="middle" font-family="Arial, Microsoft YaHei, PingFang SC, sans-serif">
     <text x="423" y="448" font-size="21" font-weight="600" letter-spacing=".6" fill="#253347">翻斗花园今日放映：童年不限时。</text>
     <text x="423" y="477" font-size="16" fill="#546477">Now showing in Fandou Garden: childhood on repeat.</text>
-    <path fill="#266481" d="M386 490l13 8-13 8Z"/>
-    <text x="435" y="503" font-size="14" font-weight="bold" fill="#266481">Bilibili</text>
+    <path fill="#266481" d="M392 492.5l10 5.5-10 5.5Z"/>
+    <text x="431.5" y="503" font-size="15" font-weight="bold" fill="#266481">Bilibili</text>
   </g>
 </svg>
