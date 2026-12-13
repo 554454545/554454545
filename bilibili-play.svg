@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="34" viewBox="0 0 122 34">
+  <title>Watch on Bilibili</title>
+  <rect x=".5" y=".5" width="121" height="33" rx="7" fill="#112738" stroke="#386683"/>
+  <g transform="translate(14 8) scale(.75)" fill="none" stroke="#8bd7ff" stroke-width="1.8" stroke-linecap="round">
+    <rect x="2" y="6" width="20" height="15" rx="4"/>
+    <path d="M6 2l4 4m8-4-4 4M8 12v3m8-3v3"/>
+  </g>
+  <text x="39" y="22" fill="#8bd7ff" font-family="Arial, sans-serif" font-size="14" font-weight="700">Bilibili</text>
+  <path fill="#8bd7ff" d="M94 11h6v1.4h-6q-1 0-1 1v7.2q0 1 1 1h7.2q1 0 1-1V16h1.4v4.6a2.4 2.4 0 0 1-2.4 2.4H94a2.4 2.4 0 0 1-2.4-2.4v-7.2A2.4 2.4 0 0 1 94 11M101 10h5v5h-1.4v-2.6l-7.1 7.1-1-1 7.1-7.1H101Z"/>
+</svg>
