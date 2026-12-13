@@ -6,7 +6,7 @@
   <br/>
   <img src="./mint-wave.svg" width="273" alt="Mint waveform" />
 </div>
-<br clear="right"/>
+
 
 ---
 
