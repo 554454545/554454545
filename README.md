@@ -11,8 +11,5 @@
 ---
 
 <p align="center">
-  <a href="https://www.bilibili.com/video/BV1QzVR63E3L/"><img src="https://raw.githubusercontent.com/554454545/554454545/main/profile-banner.png" width="100%" alt="Illustration below the typing animation" /></a>
+  <a href="https://www.bilibili.com/video/BV1QzVR63E3L/"><img src="./fandou-photo.svg" width="100%" alt="翻斗花园今日放映：童年不限时。Now showing in Fandou Garden: childhood on repeat. 在 Bilibili 播放" /></a>
 </p>
-
-<h2 align="center">翻斗花园今日放映：童年不限时。<br/>Now showing in Fandou Garden: childhood on repeat.</h2>
-<p align="center"><a href="https://www.bilibili.com/video/BV1QzVR63E3L/"><img src="./bilibili-play.svg" width="122" height="34" alt="在 Bilibili 播放" /></a></p>
